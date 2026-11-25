@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="24dp">
+
+    <EditText
+        android:id="@+id/etNamaIncome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nama income"
+        android:inputType="textCapSentences" />
+
+    <Spinner
+        android:id="@+id/spnKategoriIncome"
+        android:layout_width="match_parent"
+        android:layout_height="48dp" />
+
+    <EditText
+        android:id="@+id/etJumlahIncome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Jumlah (Rp)"
+        android:inputType="number"
+        android:maxLength="15" />
+
+    <EditText
+        android:id="@+id/etDeskripsiIncome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Deskripsi"
+        android:inputType="textMultiLine|textCapSentences"
+        android:maxLines="3" />
+
+</LinearLayout>

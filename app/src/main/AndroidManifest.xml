@@ -23,6 +23,9 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".Income" />
+        <activity android:name=".Expense" />
+        <activity android:name=".Kategori" />
     </application>
 
 </manifest>
