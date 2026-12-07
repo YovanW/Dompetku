@@ -60,6 +60,13 @@ class Income : AppCompatActivity() {
         findViewById<Button>(R.id.btnTambahIncome).setOnClickListener {
             tampilkanForm(null)
         }
+
+        findViewById<Button>(R.id.btnKembaliIncome).setOnClickListener { finish() }
+
+        val editId = intent.getLongExtra("EDIT_ID", -1L)
+        if (editId != -1L && savedInstanceState == null) {
+            semuaIncome.find { it.id == editId }?.let { tampilkanForm(it) }
+        }
     }
 
     private fun hariIni(): String =

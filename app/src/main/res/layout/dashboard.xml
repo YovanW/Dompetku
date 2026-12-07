@@ -6,15 +6,15 @@
     android:layout_height="match_parent">
 
     <TextView
+        android:id="@+id/tvSaldo"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="4dp"
         android:layout_marginTop="10dp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        android:textSize="30dp"
-        android:text="Saldo: ">
-    </TextView>
+        android:textSize="24sp"
+        android:text="Saldo: " />
 
     <Button
         android:id="@+id/Income"
@@ -70,24 +70,25 @@
         android:text="Kategori" />
 
     <TextView
+        android:id="@+id/tvIncome"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="4dp"
         android:layout_marginTop="150dp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        android:textSize="30dp"
-        android:text="Income: ">
-    </TextView>
+        android:textSize="24sp"
+        android:text="Income: " />
+
     <TextView
+        android:id="@+id/tvExpense"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="4dp"
         android:layout_marginTop="200dp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        android:textSize="30dp"
-        android:text="Expense: ">
-    </TextView>
+        android:textSize="24sp"
+        android:text="Expense: " />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

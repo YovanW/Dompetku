@@ -15,16 +15,19 @@ class AdapterExpense(
     private val onHapus: (dcExpense) -> Unit
 ) : RecyclerView.Adapter<AdapterExpense.ViewHolder>() {
 
+
+
     class ViewHolder(view: View) : RecyclerView.ViewHolder(view) {
         val nama: TextView = view.findViewById(R.id.namaExpense)
         val jumlah: TextView = view.findViewById(R.id.jumlahExpense)
         val deskripsi: TextView = view.findViewById(R.id.deskripsiExpense)
+        val btnUbah: Button = view.findViewById(R.id.btnUbahExpense)
         val btnHapus: Button = view.findViewById(R.id.btnHapusExpense)
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolder {
         val view = LayoutInflater.from(parent.context)
-            .inflate(R.layout.activity_income, parent, false)
+            .inflate(R.layout.expense_recycle, parent, false)
         return ViewHolder(view)
     }
 
@@ -38,6 +41,7 @@ class AdapterExpense(
 
         // tekan item untuk mengubah
         holder.itemView.setOnClickListener { onUbah(item) }
+        holder.btnUbah.setOnClickListener { onUbah(item) }
         holder.btnHapus.setOnClickListener { onHapus(item) }
     }
 

@@ -36,4 +36,20 @@ object KategoriStore {
         dcKategori(6, "Tagihan", EXPENSE),
         dcKategori(7, "Lainnya", EXPENSE)
     )
+
+    fun tambah(context: Context, nama: String, tipe: String): Boolean {
+        val data = muat(context)
+        // tolak nama kembar pada tipe yang sama
+        if (data.any { it.tipe == tipe && it.nama.equals(nama, ignoreCase = true) }) return false
+        val idBaru = (data.maxOfOrNull { it.id } ?: 0) + 1
+        data.add(dcKategori(idBaru, nama, tipe))
+        simpan(context, data)
+        return true
+    }
+
+    fun hapus(context: Context, id: Int) {
+        val data = muat(context)
+        data.removeAll { it.id.toInt() == id }
+        simpan(context, data)
+    }
 }

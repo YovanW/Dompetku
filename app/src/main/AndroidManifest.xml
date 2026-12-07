@@ -26,6 +26,8 @@
         <activity android:name=".Income" />
         <activity android:name=".Expense" />
         <activity android:name=".Kategori" />
+        <activity android:name=".Transaksi" />
+        <activity android:name=".Laporan" />
     </application>
 
 </manifest>

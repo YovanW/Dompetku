@@ -38,6 +38,16 @@
         app:layout_constraintTop_toBottomOf="@id/jumlahIncome" />
 
     <Button
+        android:id="@+id/btnUbahIncome"
+        android:layout_width="127dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="8dp"
+        android:text="Ubah"
+        app:layout_constraintEnd_toStartOf="@id/btnHapusIncome"
+        app:layout_constraintTop_toBottomOf="@id/deskripsiIncome" />
+
+    <Button
         android:id="@+id/btnHapusIncome"
         android:layout_width="127dp"
         android:layout_height="wrap_content"

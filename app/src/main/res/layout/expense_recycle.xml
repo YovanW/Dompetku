@@ -38,6 +38,16 @@
         app:layout_constraintTop_toBottomOf="@id/jumlahExpense" />
 
     <Button
+        android:id="@+id/btnUbahExpense"
+        android:layout_width="127dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="8dp"
+        android:text="Ubah"
+        app:layout_constraintEnd_toStartOf="@id/btnHapusExpense"
+        app:layout_constraintTop_toBottomOf="@id/deskripsiExpense" />
+
+    <Button
         android:id="@+id/btnHapusExpense"
         android:layout_width="127dp"
         android:layout_height="wrap_content"

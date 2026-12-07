@@ -58,6 +58,13 @@ class Expense : AppCompatActivity() {
         findViewById<Button>(R.id.btnTambahExpense).setOnClickListener {
             tampilkanForm(null)
         }
+
+        findViewById<Button>(R.id.btnKembaliExpense).setOnClickListener { finish() }
+
+        val editId = intent.getLongExtra("EDIT_ID", -1L)
+        if (editId != -1L && savedInstanceState == null) {
+            semuaExpense.find { it.id == editId }?.let { tampilkanForm(it) }
+        }
     }
 
     private fun hariIni(): String =

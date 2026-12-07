@@ -19,12 +19,13 @@ class AdapterIncome(
         val nama: TextView = view.findViewById(R.id.namaIncome)
         val jumlah: TextView = view.findViewById(R.id.jumlahIncome)
         val deskripsi: TextView = view.findViewById(R.id.deskripsiIncome)
+        val btnUbah: Button = view.findViewById(R.id.btnUbahIncome)
         val btnHapus: Button = view.findViewById(R.id.btnHapusIncome)
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolder {
         val view = LayoutInflater.from(parent.context)
-            .inflate(R.layout.dialog_income, parent, false)
+            .inflate(R.layout.income_recycle, parent, false)
         return ViewHolder(view)
     }
 
@@ -38,6 +39,7 @@ class AdapterIncome(
 
         // tekan item untuk mengubah
         holder.itemView.setOnClickListener { onUbah(item) }
+        holder.btnUbah.setOnClickListener { onUbah(item) }
         holder.btnHapus.setOnClickListener { onHapus(item) }
     }
 
