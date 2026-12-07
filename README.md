@@ -13,9 +13,9 @@ Minggu 1 :
 ============================================================
 
 Dari Project minggu lalu (minggu 2) :
-Register dan terdaftar di Firestore
-Login menggunakan akun yang terdaftar
-Logout keluar dari akun
-CRUD transaksi ke Firestore (Sync)
-Sync bisa dilakukan per data / keseluruhan data
-Filter data
+1. Register dan terdaftar di Firestore
+2. Login menggunakan akun yang terdaftar
+3. Logout keluar dari akun
+4. CRUD transaksi ke Firestore (Sync)
+5. Sync bisa dilakukan per data / keseluruhan data
+6. Filter data
