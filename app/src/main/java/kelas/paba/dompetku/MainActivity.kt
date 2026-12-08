@@ -1,11 +1,16 @@
 package kelas.paba.dompetku
 
+import android.app.AlertDialog
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.TextView
 import androidx.activity.ComponentActivity
 import androidx.activity.enableEdgeToEdge
+import android.util.Log
+import com.google.firebase.Firebase
+import com.google.firebase.firestore.firestore
+import com.google.firebase.auth.auth
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -31,6 +36,31 @@ class MainActivity : ComponentActivity() {
         findViewById<Button>(R.id.Laporan).setOnClickListener {
             startActivity(Intent(this, Laporan::class.java))
         }
+        findViewById<Button>(R.id.btnLogout).setOnClickListener {
+            Firebase.auth.signOut()
+            // kosongkan riwayat layar supaya tombol Back tidak kembali ke dashboard
+            startActivity(
+                Intent(this, Login::class.java)
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+            )
+        }
+        findViewById<Button>(R.id.btnLogout).setOnClickListener {
+            val belum = CloudStore.jumlahBelumSync(this)
+            if (belum > 0) {
+                AlertDialog.Builder(this)
+                    .setTitle("Logout")
+                    .setMessage(
+                        "Ada $belum perubahan yang belum ter-sync. Data lokal akan dihapus saat " +
+                                "logout dan tidak bisa dikembalikan. Lanjutkan?"
+                    )
+                    .setPositiveButton("Logout") { _, _ -> keluar() }
+                    .setNegativeButton("Batal", null)
+                    .show()
+            } else {
+                keluar()
+            }
+        }
+
     }
 
     override fun onResume() {
@@ -46,4 +76,12 @@ class MainActivity : ComponentActivity() {
         findViewById<TextView>(R.id.tvExpense).text = "Expense: ${DataStore.rupiah(expense)}"
     }
 
+    private fun keluar() {
+        CloudStore.bersihkanLokal(this)
+        Firebase.auth.signOut()
+        startActivity(
+            Intent(this, Login::class.java)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+        )
+    }
 }

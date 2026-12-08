@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "875329371339",
+    "project_id": "fir-dompetku",
+    "storage_bucket": "fir-dompetku.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:875329371339:android:d13cabff5bfc85ff8c2f4e",
+        "android_client_info": {
+          "package_name": "kelas.paba.dompetku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD37OLRKMmodb45zbl7B7AYNq2kytZ-iCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

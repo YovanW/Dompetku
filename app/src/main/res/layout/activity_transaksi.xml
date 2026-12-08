@@ -10,6 +10,32 @@
         android:layout_height="wrap_content"
         android:text="Kembali" />
 
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnSyncSemua"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Sync Semua" />
+
+        <Button
+            android:id="@+id/btnAmbilCloud"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Ambil dari Cloud" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvInfoSync"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp" />
+
     <EditText
         android:id="@+id/etCari"
         android:layout_width="match_parent"
@@ -32,6 +58,24 @@
 
         <Spinner
             android:id="@+id/spnUrut"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Spinner
+            android:id="@+id/spnSync"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+
+        <Spinner
+            android:id="@+id/spnKategori"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1" />

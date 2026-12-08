@@ -37,6 +37,17 @@
         app:layout_constraintTop_toBottomOf="@id/tvNamaTransaksi" />
 
     <TextView
+        android:id="@+id/tvStatusSync"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="status"
+        android:textStyle="italic"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvInfoTransaksi" />
+
+    <TextView
         android:id="@+id/tvDeskripsiTransaksi"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
@@ -46,7 +57,7 @@
         android:text="deskripsi"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvInfoTransaksi" />
+        app:layout_constraintTop_toBottomOf="@id/tvStatusSync" />
 
     <Button
         android:id="@+id/btnHapusTransaksi"
@@ -65,6 +76,16 @@
         android:layout_marginEnd="8dp"
         android:text="Ubah"
         app:layout_constraintEnd_toStartOf="@id/btnHapusTransaksi"
+        app:layout_constraintTop_toBottomOf="@id/tvDeskripsiTransaksi" />
+
+    <Button
+        android:id="@+id/btnSyncTransaksi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="8dp"
+        android:text="Sync"
+        app:layout_constraintEnd_toStartOf="@id/btnUbahTransaksi"
         app:layout_constraintTop_toBottomOf="@id/tvDeskripsiTransaksi" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
